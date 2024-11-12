@@ -6,11 +6,11 @@
 /*   By: ratanaka <ratanaka@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/12 16:51:11 by ratanaka          #+#    #+#             */
-/*   Updated: 2024/11/12 18:16:58 by ratanaka         ###   ########.fr       */
+/*   Updated: 2024/11/12 19:35:10 by ratanaka         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "ft_printf.h"
 
 int	ft_putnbr_unsigned(unsigned int n)
 {

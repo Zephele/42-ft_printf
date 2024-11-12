@@ -6,11 +6,11 @@
 /*   By: ratanaka <ratanaka@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/12 16:51:11 by ratanaka          #+#    #+#             */
-/*   Updated: 2024/11/12 17:16:43 by ratanaka         ###   ########.fr       */
+/*   Updated: 2024/11/12 19:35:14 by ratanaka         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "ft_printf.h"
 
 static int	write_0_int_min(int n)
 {
